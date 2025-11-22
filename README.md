@@ -29,8 +29,7 @@ unit-testing-nodejs/
 1. Pastikan **Node.js 14+** dan **npm** sudah terinstal.
 2. Clone repository:
 ```bash
-git clone [URL_REPOSITORY]
-cd unit-testing-nodejs
+git clone https://github.com/naursyy/nodejs-bookmanager.git
 ```
 3. Install dependencies:
 ```bash
